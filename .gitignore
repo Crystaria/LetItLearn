@@ -1,0 +1,8 @@
+# LetItLearn learning memory is private runtime state, not source.
+# It lives outside the skill directory by design.
+letitlearn-memory/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
