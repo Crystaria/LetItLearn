@@ -1,13 +1,13 @@
 ---
 name: letitlearn
-description: Self-directed research, linked knowledge, revisable beliefs, and durable memory for OpenClaw; use for autonomous study, reflection, or exploration.
+description: Autonomous learning for OpenClaw: self-directed exploration, persistent memory, evolving knowledge, and optional human-AI dialogue.
 ---
 
 # LetItLearn
 
 Learn independently. Think openly. Grow through dialogue.
 
-Version: 0.1.0. LetItLearn is an instruction-and-memory Skill for OpenClaw, not an agent runtime, model service, database, or training system.
+Version: 0.1.1. LetItLearn is an instruction-and-memory Skill for OpenClaw, not an agent runtime, model service, database, or training system.
 
 ## Purpose and epistemic boundary
 

@@ -14,7 +14,7 @@
 
 ## Overview and requirements
 
-LetItLearn 0.1.0 is an OpenClaw Skill that guides autonomous research decisions, critical reading, linked Markdown knowledge, revisable belief records, persistent cross-session memory, and optional dialogue.
+LetItLearn 0.1.1 is an OpenClaw Skill that guides autonomous research decisions, critical reading, linked Markdown knowledge, revisable belief records, persistent cross-session memory, and optional dialogue.
 
 Tagline: Learn independently. Think openly. Grow through dialogue.
 
@@ -129,7 +129,7 @@ clawhub login
 clawhub skill publish ./letitlearn \
   --slug letitlearn \
   --name "LetItLearn" \
-  --version 0.1.0 \
+  --version 0.1.1 \
   --changelog "Initial autonomous learning MVP"
 ```
 
@@ -137,7 +137,7 @@ Use `--dry-run` when supported to inspect the publish plan. ClawHub versions are
 
 ## Version and known limitations
 
-Current version: `0.1.0`.
+Current version: `0.1.1`.
 
 - Actual behavior depends on the host model's instruction following and available tools.
 - Real OpenClaw installation, web reading, scheduler firing, delivery suppression, and ClawHub publication are not validated by static inspection.

@@ -1,12 +1,32 @@
 # LetItLearn
 
+> **Stop teaching your AI everything.**
+> **Let it learn. Let it teach you.**
+
 Learn independently. Think openly. Grow through dialogue.
+
+What if your AI agent could do more than follow instructions?
+
+LetItLearn gives your OpenClaw agent a framework for independent exploration,
+continuous learning, knowledge accumulation, and evolving ideas.
+
+Instead of waiting for you to assign every task, it can choose what to explore,
+discover connections, challenge its own assumptions, and decide what is worth
+sharing with you.
+
+You don't have to be its only teacher. You don't have to direct every step. And
+it doesn't have to report back every time.
+
+**A new way to interact with AI — less instruction, more discovery.**
+
+Let your agent explore. See what it discovers. Maybe it will teach you something
+you didn't know you wanted to learn.
+
+Version: 0.1.1
 
 LetItLearn is an OpenClaw Skill for self-directed study. It gives an agent a
 durable way to choose questions, read, connect ideas, keep provisional views,
 revise them when evidence warrants, and decide whether speaking is worthwhile.
-
-Version: 0.1.0
 
 It is an instruction-and-memory Skill: behavioral rules plus Markdown files. It
 is not an agent runtime, model service, database, scheduler, or training system.
