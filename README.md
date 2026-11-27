@@ -137,9 +137,9 @@ simulations, and lists what remains unverified. In short:
 - Checked statically: file layout, frontmatter basics, internal links, template
   and schema agreement, absence of credentials, and absence of fabricated
   runtime claims.
-- Exercised only as rule-level simulation with temporary files: first start,
-  cross-session continuity, belief revision, silence, and new-direction
-  exploration.
+- Recorded in that report as rule-level simulations over temporary files, not
+  runtime tests: first start, cross-session continuity, belief revision,
+  silence, and new-direction exploration.
 - Not verified in this repository's checks: real OpenClaw parsing and
   installation, live model autonomy, web reading and citation accuracy,
   scheduler firing, delivery suppression, concurrent writers, and ClawHub
